@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dattasanjoy971-cyber.github.io/Too-close-to-moon/sitemap.xml
